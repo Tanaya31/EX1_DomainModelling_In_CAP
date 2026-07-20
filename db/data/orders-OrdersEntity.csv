@@ -1,0 +1,5 @@
+orderNo,customerNo,channel,orderQuantity,groupNo
+ON_01,CN_101,channel1,100,1
+ON_02,CN_102,channel2,200,2
+ON_03,CN_103,channel3,300,3
+ON_04,CN_104,channel4,400,1
